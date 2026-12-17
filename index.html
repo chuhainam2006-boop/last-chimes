@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080a11"><title>Last Chimes · Khám phá Bellmore | zerotwo</title>
+<link rel="icon" href="hinh/logo.svg"><link rel="stylesheet" href="mau.css">
+</head><body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+<defs>
+<symbol id="arr" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="go" viewBox="0 0 28 24"><path d="M1 12h24M16 3l9 9-9 9" stroke-width="2.4" fill="none" stroke="currentColor"/></symbol>
+<symbol id="spark" viewBox="0 0 24 32"><path fill="currentColor" d="M12 0C10 14 9 14 0 16c9 2 10 2 12 16 2-14 3-14 12-16C15 14 14 14 12 0Z"/></symbol>
+</defs></svg>
+<header>
+ <a href="#trang-chu" aria-label="Last Chimes"><img src="hinh/logo.svg" alt=""></a>
+ <nav id="menu" aria-label="Điều hướng chính"></nav>
+ <div class="utilities">
+ <a class="steam" href="https://github.com/chuhainam2006-boop/last-chimes/releases/download/demo-v0.1.0/Last-Chimes-Demo-Windows.zip" download="Last-Chimes-Demo-Windows.zip" title="Tải trực tiếp bản demo Windows 64-bit · ZIP 130 MB" aria-label="Trên Steam · Tải trực tiếp bản demo Windows 64-bit, ZIP 130 MB"><img alt="" src="hinh/steam.png">Trên Steam</a>
+ <button class="music" aria-label="Bật nhạc" aria-pressed="false"><i></i><i></i><i></i><i></i><i></i></button>
+ <button class="burger" aria-label="Mở menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+ </div>
+</header>
+<div class="download-note" role="status" hidden>
+ <strong>Bản demo Windows 64-bit · ZIP 130 MB</strong>
+ Giải nén toàn bộ rồi mở <b>Choi Last Chimes.bat</b>.
+ <button aria-label="Đóng hướng dẫn tải">×</button>
+</div>
+<audio src="hinh/nhac.mp3" preload="none" loop></audio>
+<aside aria-label="Lướt giữa các phần">
+ <button class="up" aria-label="Phần trước"><svg><use href="#arr"/></svg></button>
+ <div id="index"></div>
+ <button class="down" aria-label="Phần sau"><svg><use href="#arr"/></svg></button>
+</aside>
+<main>
+<section id="trang-chu" aria-label="Trang chủ">
+ <div class="cover"></div><div class="oblique"></div><div class="clock" aria-hidden="true"></div>
+ <div class="heroinfo">
+  <h1><img src="hinh/logo.svg" alt="Last Chimes"></h1>
+  <div class="slogan">Một phút dài vô tận</div>
+  <div class="rule"><svg><use href="#spark"/></svg></div>
+  <div class="launch">30.12.2026 <span></span> <img alt="" src="hinh/steam.png"> STEAM</div>
+  <a class="cta" href="#ban-do">Khám phá Bellmore<svg><use href="#go"/></svg></a>
+  <button class="watch" aria-haspopup="dialog" aria-controls="trailer">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 12 29 20 16 28Z" fill="currentColor"/></svg>
+   Xem trailer <span>00:30</span>
+  </button>
+ </div>
+ <a class="scroll" href="#nhan-vat"><span class="mouse"></span>Lướt xuống<svg><use href="#arr"/></svg></a>
+ <div class="edition">zerotwo</div>
+</section>
+<section id="nhan-vat" aria-label="Nhân vật">
+ <div class="skewbg"></div><div class="clock" aria-hidden="true"></div>
+ <h2 class="label">Nhân vật<strong>02</strong></h2>
+ <div class="cast" data-swipe="cast">
+  <div class="figure" aria-hidden="true"></div>
+  <div class="bio" aria-live="polite"></div>
+  <div class="faces group" aria-label="Chọn nhân vật">
+   <button data-step="-1" aria-label="Nhân vật trước" class="prev"><svg><use href="#arr"/></svg></button>
+   <div id="faces"></div>
+   <button data-step="1" aria-label="Nhân vật sau"><svg><use href="#arr"/></svg></button>
+  </div>
+ </div>
+</section>
+<section id="ban-do" aria-label="Bản đồ Bellmore">
+ <div class="estate">
+  <img src="hinh/bellmore.jpg" alt="Nhìn từ cổng sắt về phía hai tháp và đồng hồ trung tâm.">
+  <div id="pins"></div>
+ </div>
+ <div class="directory"><div class="eyebrow">03 &nbsp; / &nbsp; Bản đồ</div><h2>Bellmore</h2>
+  <div id="places"></div>
+ </div>
+ <div class="mapfoot">Chọn một địa điểm để khám phá</div>
+</section>
+<section id="cot-truyen" aria-label="Cốt truyện">
+ <div class="haze"></div><h2 class="label">Cốt truyện<strong>04</strong></h2>
+ <div class="book" data-swipe="story">
+  <div class="covers" aria-live="polite"></div>
+  <button class="prev round" aria-label="Chương trước" data-step="-1"><svg><use href="#arr"/></svg></button>
+  <button class="next round" aria-label="Chương sau" data-step="1"><svg><use href="#arr"/></svg></button>
+  <div class="chapterdots"></div>
+ </div>
+</section>
+<section id="thu-vien" aria-label="Thư viện">
+ <h2 class="label">Thư viện<strong>05</strong></h2>
+ <div class="album" data-swipe="gallery">
+  <div class="filters" aria-label="Loại hình ảnh"></div>
+  <div class="exhibit">
+   <button class="prev round" aria-label="Ảnh trước" data-step="-1"><svg><use href="#arr"/></svg></button>
+   <button id="enlarge" aria-label="Xem ảnh lớn"><img alt=""><svg viewBox="0 0 30 30"><path d="M4 12V4H12M18 4H26V12M26 18V26H18M12 26H4V18" stroke="white" stroke-width="2.4" fill="none"/></svg></button>
+   <button class="next round" aria-label="Ảnh sau" data-step="1"><svg><use href="#arr"/></svg></button>
+  </div>
+  <div class="imagecaption" aria-live="polite"></div>
+  <div class="thumbs" aria-label="Chọn hình ảnh"></div>
+ </div>
+</section>
+<section id="zerotwo" aria-label="zerotwo">
+ <div class="team"><div class="eyebrow">06 &nbsp; / &nbsp; Nhóm phát triển</div>
+ <h2>zerotwo</h2>
+ <p>Last Chimes ra mắt trên Steam ngày <b>30/12/2026</b>.</p>
+ <button class="cta" data-release>Thông tin phát hành<svg><use href="#go"/></svg></button></div>
+ <footer><img src="hinh/logo.svg" alt="Last Chimes"><span>© 2026 zerotwo</span>
+ <a href="#trang-chu">Về đầu trang <svg><use href="#arr"/></svg></a></footer>
+</section>
+</main>
+<dialog aria-labelledby="detail-title"><button class="close" aria-label="Đóng"><svg viewBox="0 0 26 26"><path d="m5 5 16 16M21 5 5 21" stroke="currentColor" stroke-width="3"/></svg></button><div id="detail"></div></dialog>
+<dialog id="trailer" aria-labelledby="trailer-title">
+ <div class="filmbar">
+  <h2 id="trailer-title">Last Chimes <span>Trailer trò chơi</span></h2>
+  <button class="close" aria-label="Đóng trailer"><svg viewBox="0 0 26 26"><path d="m5 5 16 16M21 5 5 21" stroke="currentColor" stroke-width="3"/></svg></button>
+ </div>
+ <video controls playsinline preload="none" poster="hinh/hero.webp" src="media/Last-Chimes-Trailer-30s.mp4" aria-label="Trailer Last Chimes, 30 giây"></video>
+ <p class="film-error" hidden>Trình duyệt chưa phát được video. <a href="media/Last-Chimes-Trailer-30s.mp4" download>Tải trailer MP4</a></p>
+</dialog>
+<script src="tuong-tac.js"></script>
+</body></html>
