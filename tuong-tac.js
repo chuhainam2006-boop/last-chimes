@@ -61,7 +61,14 @@ for(let clock of all('.clock')){
 }
 const music=$('.music'),audio=$('audio')
 audio.volume=.29
+let autoMusic=location.search!=='?kiem-tra'
+function tryMusic(e){
+ if(!autoMusic||!audio.paused||movie.open||e?.target?.closest?.('.music,.watch,#trailer'))return
+ if(e?.type==='keydown'&&(e.key==='Escape'||e.ctrlKey||e.metaKey||e.altKey))return
+ audio.play().catch(()=>{})
+}
 music.onclick=async()=>{
+ autoMusic=false
  if(!audio.paused)audio.pause()
  else try{await audio.play()}catch{music.setAttribute('aria-label','Không mở được nhạc');return}
 }
@@ -71,6 +78,8 @@ for(let event of ['play','pause'])audio.addEventListener(event,()=>{
 })
 const movie=$('#trailer'),film=movie.querySelector('video'),note=$('.download-note')
 let resumeMusic=false,noticeTimer
+for(const event of ['pointerdown','touchend','click','keydown'])document.addEventListener(event,tryMusic,{capture:true,passive:true})
+tryMusic()
 function hideNote(){clearTimeout(noticeTimer);note.hidden=true}
 note.querySelector('button').onclick=hideNote
 $('.steam').addEventListener('click',()=>{
@@ -79,7 +88,7 @@ $('.steam').addEventListener('click',()=>{
 })
 $('.watch').onclick=()=>{
  hideNote()
- resumeMusic=!audio.paused
+ resumeMusic=autoMusic||!audio.paused
  if(resumeMusic)audio.pause()
  movie.showModal()
  film.currentTime=0
