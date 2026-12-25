@@ -5,15 +5,15 @@ const state={cast:0,story:0,gallery:0,category:0,place:0}
 let active=-1, currentDetail=null
 const people=[
  ['Elia Vane','Cô gái đưa thư','Elia hai mươi tuổi, làm nghề đưa thư. Bưu điện giao cho cô một bức thư niêm phong đã nằm trong kho hai mươi năm, dặn đúng tên cô phải đi giao. Cô chỉ định giao thư rồi về nhà.',0,'#bbdef2'],
- ['Iris Bellmore','Con nuôi người thợ đồng hồ','Elia gặp Iris khi cánh cổng đã đóng. Iris biết cách tránh người gác đèn, và biết muốn ra khỏi Bellmore phải tìm đủ ba bộ phận của chiếc đồng hồ. Có những câu hỏi cô không trả lời thật.',4,'#ffd08c'],
+ ['Iris Bellmore','Con nuôi người thợ đồng hồ','Elia gặp Iris khi cánh cổng đã đóng. Iris biết cách tránh người gác đèn, và biết muốn ra khỏi Bellmore phải tìm đủ ba bánh răng của chiếc đồng hồ. Có những câu hỏi cô không trả lời thật.',4,'#ffd08c'],
  ['Morrow Vale','Người gác đèn','Đêm này qua đêm khác, Morrow xách đèn đi tuần quanh Bellmore. Ông gần như mù, chỉ thấy những gì ánh đèn soi tới. Nhưng ông nghe được hết.',-1,'#ff9c7d']
 ]
 const locs=[
  ['Cổng sắt Bellmore',2,'Dinh thự đã bỏ hoang từ lâu, vậy mà cánh cổng tự mở khi Elia Vane tới gần. Cô vừa bước vào, hai cánh sắt đóng sập lại sau lưng. Cô gọi, không ai đáp.',3,'Sân xe ngựa','Gặp Elia Vane','cast',0,536,534],
- ['Đồng hồ trung tâm',6,'Giữa mê cung cây, chiếc đồng hồ lớn dừng ở 11 giờ 59 phút. Ba bộ phận của nó đã bị tháo ra và giấu đi. Ngoài kia hai mươi năm đã trôi qua, bên trong vẫn là một phút trước nửa đêm.',4,'Nhìn từ trên cao','Đọc câu chuyện','story',0,634,340],
+ ['Đồng hồ trung tâm',6,'Giữa mê cung cây, chiếc đồng hồ lớn dừng ở 11 giờ 59 phút. Ba bánh răng của nó đã bị tháo ra và giấu đi. Ngoài kia hai mươi năm đã trôi qua, bên trong vẫn là một phút trước nửa đêm.',4,'Nhìn từ trên cao','Đọc câu chuyện','story',0,634,340],
  ['Nhà thờ',7,'Hai tháp cao hiện lên ở cuối sân, khung cửa tròn nằm giữa hai mặt đồng hồ. Nghĩa trang ở phía sau nhà thờ. Từ sân trước, muốn tới đó phải đi vòng lối phía đông.',1,'Nhìn từ sân chính','Xem đồng hồ','place',1,692,148],
  ['Cây phong cổ thụ',8,'Người ta kể một gia chủ đời trước đem cây phong về bằng thuyền, từ bên kia thế giới. Nó rụng lá quanh năm mà không bao giờ trụi. Mỗi lần nhà này chôn một người, lá lại đỏ thêm.',1,'Toàn cảnh','Trở lại cổng sắt','place',0,797,454],
- ['Khu nghĩa trang',9,'Các đời gia chủ Bellmore nằm lại ở đây, ai cũng chết trẻ. Theo lời Iris, ba bộ phận của chiếc đồng hồ được giấu giữa những ngôi mộ này.',5,'Đèn lồng trong tán lá','Gặp Iris Bellmore','cast',1,942,176],
+ ['Khu nghĩa trang',9,'Các đời gia chủ Bellmore nằm lại ở đây, ai cũng chết trẻ. Theo lời Iris, ba bánh răng của chiếc đồng hồ được giấu giữa những ngôi mộ này.',5,'Đèn lồng trong tán lá','Gặp Iris Bellmore','cast',1,942,176],
  ['Nhà nguyện',10,'Bên trái sân, mái nhọn của nhà nguyện hiện lên trong bóng tối. Ô cửa kính màu vẫn sáng, dù trong dinh thự gần như không còn ai.',1,'Toàn cảnh','Xem đồng hồ','place',1,371,288],
  ['Đường vào điền trang',11,'Từ ven rừng, con đường dẫn tới cổng sắt Bellmore. Elia đi lối này để giao bức thư đã nằm trong kho bưu điện hai mươi năm.',14,'Góc nhìn ven rừng','Đến cổng sắt','place',0],
  ['Cầu đá bên hồ liễu',12,'Bên ngoài khuôn viên, cây cầu bắc qua mặt nước. Nhìn gần hơn để thấy những chiếc đèn trên lan can đá.',13,'Đèn trên lan can','Xem đường vào','place',6]
@@ -21,7 +21,7 @@ const locs=[
 const chapters=[
  ['Một phút trước nửa đêm',6,'Hai mươi năm trước, chiếc đồng hồ lớn của Bellmore dừng ở 11 giờ 59 phút. Từng người trong dinh thự tan vào sương. Ngoài cổng, năm tháng vẫn trôi. Bên trong, nửa đêm chưa bao giờ tới.',null,null,'Đến đồng hồ trung tâm','place',1],
  ['Bức thư hai mươi năm',2,'Elia Vane nhận giao một bức thư niêm phong đã nằm trong kho bưu điện hai mươi năm, dặn đúng tên cô phải đi giao. Cô không biết vì sao và cũng không hỏi. Cổng Bellmore tự mở khi cô tới gần, rồi đóng sập lại.',null,null,'Gặp Elia Vane','cast',0],
- ['Cô gái trong mê cung',4,'Lần theo ánh đèn trong mê cung, Elia gặp Iris. Iris bảo muốn ra khỏi đây phải tìm đủ ba bộ phận của chiếc đồng hồ, đang được giấu trong nghĩa trang.',null,null,'Gặp Iris Bellmore','cast',1],
+ ['Cô gái trong mê cung',4,'Lần theo ánh đèn trong mê cung, Elia gặp Iris. Iris bảo muốn ra khỏi đây phải tìm đủ ba bánh răng của chiếc đồng hồ, đang được giấu trong nghĩa trang.',null,null,'Gặp Iris Bellmore','cast',1],
  ['Người gác đèn',5,'Hai người vừa đi thì có tiếng chân. Họ nép vào tường cây, nín thở. Morrow xách đèn đi sát bên mà không thấy họ. Ông chỉ thấy những gì ánh đèn soi tới.',null,null,'Gặp Morrow Vale','cast',2],
  ['Dưới cây phong đỏ',8,'Dưới tán phong đỏ, Elia khe khẽ hát cho đỡ sợ. Iris hát tiếp câu sau. Hai người mới gặp nhau đêm nay, vậy mà thuộc cùng một bài hát ru.',null,null,'Đến cây phong','place',3]
 ]
@@ -29,7 +29,7 @@ const rules=[
  ['Giữ im lặng','Cúi thấp mà đi thì ông không nghe thấy. Bước thường ở gần, ông quay lại soi. Chạy thì từ xa ông cũng nghe và lao tới.'],
  ['Tránh ánh đèn','Ra khỏi quầng sáng rồi đứng yên, ông có thể đi qua ngay bên cạnh. Lọt vào ánh đèn mà không có gì che, ông sẽ đuổi.'],
  ['Nép vào chỗ khuất','Nép sát tường cây hoặc sau bia mộ, đèn không soi tới và ông mất dấu bạn.'],
- ['Tìm ba bộ phận','Soi bia mộ, mở cửa, gom đủ ba bộ phận rồi mang về chiếc đồng hồ giữa vườn. Nếu bị bắt, bạn trở lại chỗ cũ. Vẫn là 11:59.']
+ ['Tìm ba bánh răng','Soi bia mộ, mở cửa, gom đủ ba bánh răng rồi mang về chiếc đồng hồ giữa vườn. Nếu bị bắt, bạn trở lại chỗ cũ. Vẫn là 11:59.']
 ]
 const albums=[
  ['Ảnh chủ đạo',[[1,'Tháp đồng hồ Bellmore'],[2,'Ánh trăng'],[0,'Cánh cổng đã đóng lại'],[5,'Thoát khỏi Bellmore'],[11,'Một phút trước nửa đêm']]],
