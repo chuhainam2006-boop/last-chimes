@@ -2,7 +2,15 @@
 <html lang="vi"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080a11"><title>Last Chimes · Khám phá Bellmore | zerotwo</title>
-<link rel="icon" href="hinh/logo.svg"><link rel="stylesheet" href="mau.css?v=20261218-1">
+<meta name="description" content="Elia mang một bức thư đến dinh thự Bellmore, nơi đồng hồ dừng ở 11:59. Game nhập vai truy đuổi, sinh tồn và khám phá bí mật của nhóm zerotwo.">
+<meta property="og:type" content="website"><meta property="og:title" content="Last Chimes · Một phút dài vô tận">
+<meta property="og:description" content="Tiếng động gọi ông tới. Ánh đèn cho ông thấy bạn.">
+<meta property="og:url" content="https://chuhainam2006-boop.github.io/last-chimes/">
+<meta property="og:image" content="https://chuhainam2006-boop.github.io/last-chimes/hinh/chia-se.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="hinh/hero.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="hinh/bv.woff2" crossorigin>
+<link rel="icon" href="hinh/logo.svg"><link rel="stylesheet" href="mau.css?v=20261225-4">
 </head><body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
 <defs>
@@ -14,16 +22,11 @@
  <a href="#trang-chu" aria-label="Last Chimes"><img src="hinh/logo.svg" alt=""></a>
  <nav id="menu" aria-label="Điều hướng chính"></nav>
  <div class="utilities">
- <a class="steam" href="https://github.com/chuhainam2006-boop/last-chimes/releases/download/demo-v0.1.0/Last-Chimes-Demo-Windows.zip" download="Last-Chimes-Demo-Windows.zip" title="Tải trực tiếp bản demo Windows 64-bit · ZIP 130 MB" aria-label="Trên Steam · Tải trực tiếp bản demo Windows 64-bit, ZIP 130 MB"><img alt="" src="hinh/steam.png">Trên Steam</a>
+ <button class="steam" data-release aria-haspopup="dialog" aria-label="Trên Steam · Thông tin phát hành"><img alt="" src="hinh/steam.png">Trên Steam</button>
  <button class="music" aria-label="Bật nhạc" aria-pressed="false"><i></i><i></i><i></i><i></i><i></i></button>
  <button class="burger" aria-label="Mở menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
  </div>
 </header>
-<div class="download-note" role="status" hidden>
- <strong>Bản demo Windows 64-bit · ZIP 130 MB</strong>
- Giải nén toàn bộ rồi mở <b>Choi Last Chimes.bat</b>.
- <button aria-label="Đóng hướng dẫn tải">×</button>
-</div>
 <audio src="hinh/nhac.mp3" preload="none" loop></audio>
 <aside aria-label="Lướt giữa các phần">
  <button class="up" aria-label="Phần trước"><svg><use href="#arr"/></svg></button>
@@ -62,7 +65,7 @@
 </section>
 <section id="ban-do" aria-label="Bản đồ Bellmore">
  <div class="estate">
-  <img src="hinh/bellmore.jpg" alt="Nhìn từ cổng sắt về phía hai tháp và đồng hồ trung tâm.">
+  <img src="hinh/bellmore.webp" width="1280" height="720" loading="lazy" alt="Nhìn từ cổng sắt về phía hai tháp và đồng hồ trung tâm.">
   <div id="pins"></div>
  </div>
  <div class="directory"><div class="eyebrow">03 &nbsp; / &nbsp; Bản đồ</div><h2>Bellmore</h2>
@@ -79,8 +82,18 @@
   <div class="chapterdots"></div>
  </div>
 </section>
+<section id="loi-choi" aria-label="Lối chơi">
+ <div class="shade"></div><h2 class="label">Lối chơi<strong>05</strong></h2>
+ <div class="survive">
+  <div class="law">
+   <p>Tiếng động gọi ông tới.<br>Ánh đèn cho ông thấy bạn.</p>
+   <span>Elia và Iris không biết đánh nhau. Họ sống sót nhờ bóng tối, sự im lặng và nhờ nhau.</span>
+  </div>
+  <ol id="rules"></ol>
+ </div>
+</section>
 <section id="thu-vien" aria-label="Thư viện">
- <h2 class="label">Thư viện<strong>05</strong></h2>
+ <h2 class="label">Thư viện<strong>06</strong></h2>
  <div class="album" data-swipe="gallery">
   <div class="filters" aria-label="Loại hình ảnh"></div>
   <div class="exhibit">
@@ -93,9 +106,9 @@
  </div>
 </section>
 <section id="zerotwo" aria-label="zerotwo">
- <div class="team"><div class="eyebrow">06 &nbsp; / &nbsp; Nhóm phát triển</div>
+ <div class="team"><div class="eyebrow">07 &nbsp; / &nbsp; Nhóm phát triển</div>
  <h2>zerotwo</h2>
- <p>Last Chimes ra mắt trên Steam ngày <b>30/12/2026</b>.</p>
+ <p>Last Chimes là game nhập vai truy đuổi, sinh tồn và khám phá bí mật, dài khoảng 20–30 phút. Ra mắt trên Steam ngày <b>30/12/2026</b>.</p>
  <button class="cta" data-release>Thông tin phát hành<svg><use href="#go"/></svg></button></div>
  <footer><img src="hinh/logo.svg" alt="Last Chimes"><span>© 2026 zerotwo</span>
  <a href="#trang-chu">Về đầu trang <svg><use href="#arr"/></svg></a></footer>
@@ -110,5 +123,5 @@
  <video controls playsinline preload="none" poster="hinh/hero.webp" src="media/Last-Chimes-Trailer-30s.mp4" aria-label="Trailer Last Chimes, 30 giây"></video>
  <p class="film-error" hidden>Trình duyệt chưa phát được video. <a href="media/Last-Chimes-Trailer-30s.mp4" download>Tải trailer MP4</a></p>
 </dialog>
-<script src="tuong-tac.js?v=music1"></script>
+<script src="tuong-tac.js?v=20261225-3"></script>
 </body></html>
